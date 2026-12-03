@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "449241586851",
+    "project_id": "prokimpa-toba",
+    "storage_bucket": "prokimpa-toba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:449241586851:android:eb9eb227d754ce53cc3316",
+        "android_client_info": {
+          "package_name": "com.example.prokimpa_toba"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxNA6iiXkvMoXw_T3dcWAZIbdl660I-kc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
